@@ -44,7 +44,7 @@ Review fiber optic pricing and perceived value
 Encourage migration to automatic payment methods
 Prioritize retention spend using the tenure × contract risk matrix
 
-📁 Repository Contents
+Repository Contents
 Telecom_Churn_Analysis_Report.docx — full write-up: problem statement, methodology, findings, and recommendations
 telecom_churn_cleaned.xlsx — cleaned dataset with pivot table analysis
 Telecom_Churn_Dashboard.pbix — interactive Power BI dashboard
